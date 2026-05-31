@@ -1,0 +1,14 @@
+streamlit
+pandas
+numpy
+openpyxl
+xlsxwriter
+folium
+branca
+matplotlib
+scikit-learn
+networkx
+geopandas
+shapely
+pyproj
+rtree

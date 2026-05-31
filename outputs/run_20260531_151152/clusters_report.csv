@@ -1,0 +1,58 @@
+cluster_id,usina_a,usina_b,dist_km
+1,Leopoldo Bulhões II (Raízen),Leopoldo Bulhões I (Claro),0.0
+1,Luziânia,Leopoldo Bulhões I (Claro),81.359
+1,Luziânia,Leopoldo Bulhões II (Raízen),81.359
+3,Niquelândia II,Niquelândia,0.0
+3,Brasília,Niquelândia,141.066
+3,Niquelândia II,Brasília,141.066
+4,Guarantã,Presidente Alves,30.496
+4,Guarantã,Neves Paulista,117.373
+4,Presidente Alves,Neves Paulista,145.407
+5,Presidente Epitacio,Panorama,56.032
+5,Andradina,Panorama,76.752
+5,Andradina,Presidente Epitacio,132.354
+6,Pirangi III,Pirangi I,0.0
+6,Pirangi I,Ituverava,128.767
+6,Pirangi III,Ituverava,128.767
+7,Ibiá III,Ibiá I,0.575
+7,Ibiá III,Ibiá II,3.342
+7,Ibiá I,Ibiá II,3.766
+8,Iraí de Minas II,Iraí de Minas I,0.368
+8,Iraí de Minas II,Nova Ponte,28.532
+8,Iraí de Minas I,Nova Ponte,28.71
+9,Frutal,Barretos (Colombia),41.148
+10,Estância (Fernandópolis),Santa Albertina,57.481
+10,Macaubal I,Estância (Fernandópolis),65.842
+10,Macaubal I,Santa Albertina,114.163
+11,Cachoeira Paulista,Canas,2.834
+12,Pindamonhangaba,Taubaté,17.478
+13,Sítio do Mato,Bom Jesus da Lapa,38.289
+13,Sítio do Mato,Ibotirama,88.696
+13,Bom Jesus da Lapa,Ibotirama,126.984
+16,Rio Das Pedras,Salto de Pirapora ,88.03
+17,Tapera I,Tapera II e III,0.0
+17,Barra do Arará,Tapera II e III,26.058
+17,Tapera I,Barra do Arará,26.058
+18,São João do Rio do Peixe I,São João do Rio do Peixe II,0.283
+18,Apodi,São João do Rio do Peixe II,146.331
+18,Apodi,São João do Rio do Peixe I,146.347
+20,Alegrete I,Alegrete II,11.145
+20,Quaraí,Alegrete I,88.093
+20,Quaraí,Alegrete II,93.881
+22,Barra do Quaraí,Uruguaiana I,42.499
+23,São Borja I,São Borja II,0.765
+23,Uruguaiana IV,São Borja I,120.64
+23,Uruguaiana IV,São Borja II,121.35
+25,Guarda Mor I,Guarda Mor II,0.0
+25,Guarda Mor I,Guarda Mor III,0.0
+25,Guarda Mor II,Guarda Mor III,0.0
+27,São Mateus I,São Mateus II,6.354
+28,Luis Eduardo Magalhães I (Magalu),Luis Eduardo Magalhães I (Raízen),0.0
+28,Luis Eduardo Magalhães I (Magalu),Luis Eduardo Magalhães II,0.0
+28,Luis Eduardo Magalhães I (Raízen),Luis Eduardo Magalhães II,0.0
+29,Caracará,Campestre I e II,93.477
+29,Horizonte I,Campestre I e II,124.579
+29,Horizonte I,Caracará,182.551
+32,Varzea da Palma II (Andromeda),Várzea da Palma I (Milkway),0.01
+32,Buritizeiro,Várzea da Palma I (Milkway),45.653
+32,Varzea da Palma II (Andromeda),Buritizeiro,45.661

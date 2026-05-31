@@ -1,0 +1,74 @@
+unnamed:_0,usina_id,grupo,pot_kwp,lat,lon,estado,excedente,cluster_id
+,Luziânia,Brasal,3600.0,-16.57,-48.17,GO,False,1
+,Leopoldo Bulhões II (Raízen),GDSun,690.0,-16.457,-48.924,GO,False,1
+,Leopoldo Bulhões I (Claro),GDSun,1320.0,-16.457,-48.924,GO,False,1
+,Ceilândia,Brasal,6300.0,-15.78,-48.11,DF,False,2
+,Brasília,GDSun,2500.0,-15.7019928,-48.184623,DF,False,2
+,Guarantã,GDSun,5372.64,-21.881637,-49.571143,SP,False,3
+,Presidente Alves,GDSun,3948.75,-22.116143,-49.417756,SP,False,3
+,Cachoeira Paulista,GDSun,1311.96,-22.66878,-45.030434,SP,False,4
+,Canas,GDSun,3172.5,-22.691865,-45.042143,SP,False,4
+,Pindamonhangaba,GDSun,1311.96,-22.981577,-45.427113,SP,False,5
+,Taubaté,GDSun,1162.8,-22.997097,-45.597022,SP,False,5
+,Sítio do Mato,GDSun,1059.66,-12.84134,-43.447903,BA,False,6
+,Bom Jesus da Lapa,GDSun,1248.75,-13.166227,-43.565016,BA,False,6
+,Oliveira dos Brejinhos,GDSun,6176.25,-12.31417,-42.602878,BA,False,7
+,Ibotirama,GDSun,1147.24,-12.091873,-43.168233,BA,False,7
+,Rio Das Pedras,GDSun,5443.2,-22.832292,-47.66723,SP,False,8
+,Salto de Pirapora ,GDSun,4969.200000000001,-23.622749,-47.619557,SP,False,8
+,Niquelândia II,GDSun,628.0,-14.471187,-48.503124,GO,False,9
+,Niquelândia,GDSun,3593.85,-14.471187,-48.503124,GO,False,9
+,Andradina,GDSun,2479.68,-20.880696,-51.333492,SP,False,10
+,Presidente Epitacio,GDSun,1318.275,-21.791397,-52.156331,SP,False,10
+,Panorama,GDSun,3439.0,-21.37753,-51.847192,SP,False,10
+,Pirangi III,GDSun,2479.68,-21.107032,-48.682604,SP,False,11
+,Pirangi I,GDSun,1771.2,-21.107032,-48.682604,SP,False,11
+,Frutal,GDSun,3057.18,-20.036588,-48.902141,MG,False,12
+,Barretos (Colombia),GDSun,6560.96,-20.329364,-48.661014,SP,False,12
+,Ituverava,GDSun,4126.5,-20.30655,-47.787984,SP,False,13
+,Tapera I,GDSun,1283.0,-9.469908,-40.623188,PE,False,14
+,Barra do Arará,GDSun,2500.0,-9.5246386,-40.8542191,BA,False,14
+,Tapera II e III,GDSun,2526.66,-9.469908,-40.623188,PE,False,14
+,Apodi,GDSun,836.4,-5.617779,-37.746289,RN,False,15
+,São João do Rio do Peixe I,GDSun,918.0,-6.721176,-38.467918,PB,False,16
+,São João do Rio do Peixe II,GDSun,3100.0,-6.719666,-38.469986,PB,False,16
+,São José do Cedro,GDSun,2203.2,-26.444747,-53.537377,SC,False,17
+,Quaraí,GDSun,2974.32,-30.381297,-56.418834,RS,False,18
+,Alegrete I,GDSun,1468.8,-29.768693,-55.838317,RS,False,18
+,Alegrete II,GDSun,2808.96,-29.787722,-55.724939,RS,False,18
+,Uruguaiana II,GDSun,2857.68,-29.874291,-56.812657,RS,False,19
+,Uruguaiana IV,GDSun,2974.32,-29.525995,-56.763788,RS,False,19
+,Barra do Quaraí,GDSun,2974.32,-30.109707,-57.330978,RS,False,20
+,Uruguaiana I,GDSun,6240.24,-29.821844,-57.040764,RS,False,20
+,São Lourenço do Sul,GDSun,877.2,-31.312529,-52.048042,SC,False,21
+,Guarda Mor I,GDSun,3057.18,-17.640849,-47.04073,MG,False,22
+,Guarda Mor II,GDSun,3057.18,-17.640849,-47.04073,MG,False,22
+,Guarda Mor III,GDSun,3057.18,-17.640849,-47.04073,MG,False,22
+,Ibiá III,GDSun,2808.96,-19.510879,-46.558894,MG,False,23
+,Ibiá I,GDSun,3057.18,-19.514534,-46.562779,MG,False,23
+,Ibiá II,GDSun,3057.18,-19.480826,-46.559317,MG,False,23
+,Iraí de Minas II,GDSun,3057.18,-19.002665,-47.505515,MG,False,24
+,Nova Ponte,GDSun,3057.18,-19.201931,-47.676597,MG,False,24
+,Iraí de Minas I,GDSun,3057.18,-18.999605,-47.506848,MG,False,24
+,Macaubal I,GDSun,1131.6,-20.787972,-49.96352,SP,False,25
+,Neves Paulista,GDSun,1319.5,-20.830473,-49.674494,SP,False,25
+,Santa Albertina,GDSun,4128.0,-20.0381,-50.7118,SP,False,26
+,Estância (Fernandópolis),GDSun,5524.2,-20.240852,-50.205311,SP,False,26
+,São Borja I,GDSun,2916.0,-28.685421,-55.978677,RS,False,27
+,São Borja II,GDSun,2916.0,-28.678851,-55.976359,RS,False,27
+,Araçuaí,GDSun,3391.84,-16.82759,-42.076189,MG,False,28
+,São Mateus I,GDSun,983.97,-18.868589,-39.941018,ES,False,29
+,São Mateus II,GDSun,807.36,-18.82087,-39.907799,ES,False,29
+,Luis Eduardo Magalhães I (Magalu),GDSun,2386.8,-12.133035,-45.872299,BA,False,30
+,Luis Eduardo Magalhães I (Raízen),GDSun,612.0,-12.133035,-45.872299,BA,False,30
+,Luis Eduardo Magalhães II,GDSun,3301.3,-12.133035,-45.872299,BA,False,30
+,Irecê,GDSun,6333.6,-11.304586,-41.884053,BA,False,31
+,Caracará,GDSun,3301.0,-3.7123,-40.0434,CE,False,32
+,Campestre I e II,GDSun,2751.0,-3.339699,-39.288394,CE,False,32
+,Mãe do Rio,GDSun,5338.2,-2.07,-47.55,PA,False,33
+,São Bento do Una,GDSun,5503.0,-8.501427,-36.424042,PE,False,34
+,Varzea da Palma II (Andromeda),GDSun,5070.0,-17.676186,-44.743396,MG,False,35
+,Buritizeiro,GDSun,5148.0,-17.3282,-44.972,MG,False,35
+,Várzea da Palma I (Milkway),GDSun,742.4,-17.6761,-44.7434,MG,False,35
+,Horizonte I,GDSun,1378.65,-4.070702,-38.437574,CE,False,36
+,Aliança,GDSun,2.751,-7.5687,-35.1341,PE,False,37

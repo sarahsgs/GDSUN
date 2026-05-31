@@ -1,0 +1,86 @@
+unnamed:_0,usina_id,grupo,pot_kwp,lat,lon,estado,excedente,cluster_id
+,Pajeú,Helios,2600.0,-7.87612,-37.97206,PE,False,1
+,Flores,Helios,3100.0,-7.866,-37.975,PE,False,1
+,Rosa e Silva,Helios,75.0,-7.80661,-37.79346,PE,False,2
+,NSDG,Helios,300.0,-7.80661,-37.79346,PE,False,2
+,Pernambuco,Helios,4000.0,-7.80661,-37.79346,PE,False,2
+,Aliança,GDSun,2.751,-7.5687,-35.1341,PE,False,3
+,Frevo - Passira,Helios,2600.0,-7.97995,-35.58097,PE,False,3
+,Enercred PE,Helios,2500.0,-8.15944,-34.9372,PE,False,3
+,Notaro PE,Helios,2700.0,-8.24112,-35.75609,PE,False,4
+,São Bento do Una,GDSun,5503.0,-8.501427,-36.424042,PE,False,4
+,Frevo - Lajedo,Helios,2000.0,-8.661,-36.32219,PE,False,4
+,Presidente,Helios,3700.0,-2.05268,-60.02466,AM,False,5
+,Piracuruca,Helios,3200.0,-3.93058,-41.70786,PI,False,6
+,Balsas,Helios,2500.0,-7.55651,-46.01813,MA,False,7
+,Tapajós,Helios,1800.0,-1.07646,-46.90312,PA,False,8
+,Canas,GDSun,3172.5,-22.691865,-45.042143,SP,False,9
+,Vale Formoso,Helios,1300.0,-21.95804,-44.88844,MG,False,9
+,Cachoeira Paulista,GDSun,1311.96,-22.66878,-45.030434,SP,False,9
+,Pindamonhangaba,GDSun,1311.96,-22.981577,-45.427113,SP,False,10
+,Taubaté,GDSun,1162.8,-22.997097,-45.597022,SP,False,10
+,Propriá,Helios,1000.0,-10.24777,-36.87428,SE,False,11
+,Bom Jesus da Lapa,GDSun,1248.75,-13.166227,-43.565016,BA,False,12
+,Sítio do Mato,GDSun,1059.66,-12.84134,-43.447903,BA,False,12
+,Oliveira dos Brejinhos,GDSun,6176.25,-12.31417,-42.602878,BA,False,13
+,Ibotirama,GDSun,1147.24,-12.091873,-43.168233,BA,False,13
+,Salto de Pirapora ,GDSun,4969.200000000001,-23.622749,-47.619557,SP,False,14
+,Rio Das Pedras,GDSun,5443.2,-22.832292,-47.66723,SP,False,14
+,Niquelândia II,GDSun,628.0,-14.471187,-48.503124,GO,False,15
+,Niquelândia,GDSun,3593.85,-14.471187,-48.503124,GO,False,15
+,Andradina,GDSun,2479.68,-20.880696,-51.333492,SP,False,16
+,Presidente Epitacio,GDSun,1318.275,-21.791397,-52.156331,SP,False,16
+,Panorama,GDSun,3439.0,-21.37753,-51.847192,SP,False,16
+,Guarantã,GDSun,5372.64,-21.881637,-49.571143,SP,False,17
+,Barretos (Colombia),GDSun,6560.96,-20.329364,-48.661014,SP,False,18
+,Frutal,GDSun,3057.18,-20.036588,-48.902141,MG,False,18
+,Ituverava,GDSun,4126.5,-20.30655,-47.787984,SP,False,19
+,Pirangi I,GDSun,1771.2,-21.107032,-48.682604,SP,False,20
+,Pirangi III,GDSun,2479.68,-21.107032,-48.682604,SP,False,20
+,Barra do Arará,GDSun,2500.0,-9.5246386,-40.8542191,BA,False,21
+,Tapera II e III,GDSun,2526.66,-9.469908,-40.623188,PE,False,21
+,Tapera I,GDSun,1283.0,-9.469908,-40.623188,PE,False,21
+,Apodi,GDSun,836.4,-5.617779,-37.746289,RN,False,22
+,São João do Rio do Peixe I,GDSun,918.0,-6.721176,-38.467918,PB,False,23
+,São João do Rio do Peixe II,GDSun,3100.0,-6.719666,-38.469986,PB,False,23
+,São José do Cedro,GDSun,2203.2,-26.444747,-53.537377,SC,False,24
+,Uruguaiana I,GDSun,6240.24,-29.821844,-57.040764,RS,False,25
+,Barra do Quaraí,GDSun,2974.32,-30.109707,-57.330978,RS,False,25
+,Alegrete II,GDSun,2808.96,-29.787722,-55.724939,RS,False,26
+,Alegrete I,GDSun,1468.8,-29.768693,-55.838317,RS,False,26
+,Quaraí,GDSun,2974.32,-30.381297,-56.418834,RS,False,26
+,Uruguaiana II,GDSun,2857.68,-29.874291,-56.812657,RS,False,27
+,Uruguaiana IV,GDSun,2974.32,-29.525995,-56.763788,RS,False,27
+,São Lourenço do Sul,GDSun,877.2,-31.312529,-52.048042,SC,False,28
+,Guarda Mor III,GDSun,3057.18,-17.640849,-47.04073,MG,False,29
+,Guarda Mor I,GDSun,3057.18,-17.640849,-47.04073,MG,False,29
+,Guarda Mor II,GDSun,3057.18,-17.640849,-47.04073,MG,False,29
+,Ibiá I,GDSun,3057.18,-19.514534,-46.562779,MG,False,30
+,Ibiá II,GDSun,3057.18,-19.480826,-46.559317,MG,False,30
+,Ibiá III,GDSun,2808.96,-19.510879,-46.558894,MG,False,30
+,Iraí de Minas I,GDSun,3057.18,-18.999605,-47.506848,MG,False,31
+,Iraí de Minas II,GDSun,3057.18,-19.002665,-47.505515,MG,False,31
+,Nova Ponte,GDSun,3057.18,-19.201931,-47.676597,MG,False,31
+,Neves Paulista,GDSun,1319.5,-20.830473,-49.674494,SP,False,32
+,Macaubal I,GDSun,1131.6,-20.787972,-49.96352,SP,False,32
+,Estância (Fernandópolis),GDSun,5524.2,-20.240852,-50.205311,SP,False,33
+,Santa Albertina,GDSun,4128.0,-20.0381,-50.7118,SP,False,33
+,São Borja I,GDSun,2916.0,-28.685421,-55.978677,RS,False,34
+,São Borja II,GDSun,2916.0,-28.678851,-55.976359,RS,False,34
+,Araçuaí,GDSun,3391.84,-16.82759,-42.076189,MG,False,35
+,São Mateus I,GDSun,983.97,-18.868589,-39.941018,ES,False,36
+,São Mateus II,GDSun,807.36,-18.82087,-39.907799,ES,False,36
+,Leopoldo Bulhões I (Claro),GDSun,1320.0,-16.457,-48.924,GO,False,37
+,Leopoldo Bulhões II (Raízen),GDSun,690.0,-16.457,-48.924,GO,False,37
+,Luis Eduardo Magalhães II,GDSun,3301.3,-12.133035,-45.872299,BA,False,38
+,Luis Eduardo Magalhães I (Magalu),GDSun,2386.8,-12.133035,-45.872299,BA,False,38
+,Luis Eduardo Magalhães I (Raízen),GDSun,612.0,-12.133035,-45.872299,BA,False,38
+,Irecê,GDSun,6333.6,-11.304586,-41.884053,BA,False,39
+,Campestre I e II,GDSun,2751.0,-3.339699,-39.288394,CE,False,40
+,Caracará,GDSun,3301.0,-3.7123,-40.0434,CE,False,40
+,Mãe do Rio,GDSun,5338.2,-2.07,-47.55,PA,False,41
+,Várzea da Palma I (Milkway),GDSun,742.4,-17.6761,-44.7434,MG,False,42
+,Varzea da Palma II (Andromeda),GDSun,5070.0,-17.676186,-44.743396,MG,False,42
+,Buritizeiro,GDSun,5148.0,-17.3282,-44.972,MG,False,42
+,Horizonte I,GDSun,1378.65,-4.070702,-38.437574,CE,False,43
+,Brasília,GDSun,2500.0,-15.7019928,-48.184623,DF,False,44
